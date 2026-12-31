@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../lib/libpqcuda_fips202_cpu.a CMakeFiles/pqcuda_fips202_cpu.dir/fips202_cpu/fips202.c.o
+/usr/bin/ranlib ../../../lib/libpqcuda_fips202_cpu.a

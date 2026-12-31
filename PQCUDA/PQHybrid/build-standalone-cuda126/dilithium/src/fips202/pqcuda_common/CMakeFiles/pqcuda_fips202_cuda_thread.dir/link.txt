@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../lib/libpqcuda_fips202_cuda_thread.a CMakeFiles/pqcuda_fips202_cuda_thread.dir/fips202_cuda/thread/fips202.cu.o
+/usr/bin/ranlib ../../../lib/libpqcuda_fips202_cuda_thread.a

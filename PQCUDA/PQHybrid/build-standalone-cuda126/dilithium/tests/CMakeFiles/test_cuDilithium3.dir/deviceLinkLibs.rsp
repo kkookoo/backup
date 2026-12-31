@@ -1,0 +1,1 @@
+  "/usr/lib/x86_64-linux-gnu/libpthread.a" ../lib/libcuDilithium3.a ../lib/libpqcuda_fips202_cpu.a ../lib/libpqcuda_fips202_cuda_warp.a -lcudadevrt -lcudart_static -lrt -lpthread -ldl 

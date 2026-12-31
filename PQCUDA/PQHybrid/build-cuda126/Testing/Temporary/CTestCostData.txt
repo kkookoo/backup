@@ -1,0 +1,8 @@
+platform 24 4.64668e-05
+benchmark_policy 15 8.51437e-05
+dilithium_launch 13 0.00108364
+fips202_cpu 8 0.000192847
+fips202_cuda 6 0.0408955
+common_crypto_roundtrip 6 0.448016
+kyber_kat 4 0.28515
+---

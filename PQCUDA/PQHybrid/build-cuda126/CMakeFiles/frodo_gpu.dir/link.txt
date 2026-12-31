@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfrodo_gpu.a "CMakeFiles/frodo_gpu.dir/home/junekoo/PQCUDA/ML-KEM/FrodoKEM/FrodoKEM_GPU/frodo976.cu.o" "CMakeFiles/frodo_gpu.dir/home/junekoo/PQCUDA/ML-KEM/FrodoKEM/FrodoKEM_GPU/frodo_macrify_reference.cu.o" "CMakeFiles/frodo_gpu.dir/home/junekoo/PQCUDA/ML-KEM/FrodoKEM/FrodoKEM_GPU/fips202.cu.o" "CMakeFiles/frodo_gpu.dir/home/junekoo/PQCUDA/ML-KEM/FrodoKEM/FrodoKEM_GPU/random.cu.o" "CMakeFiles/frodo_gpu.dir/home/junekoo/PQCUDA/ML-KEM/FrodoKEM/FrodoKEM_GPU/util.cu.o"
+/usr/bin/ranlib libfrodo_gpu.a

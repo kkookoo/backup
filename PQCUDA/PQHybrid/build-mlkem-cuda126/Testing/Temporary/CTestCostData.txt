@@ -1,0 +1,13 @@
+mlkem_acvp 3 2.00333
+mlkem_support 4 0.00462082
+common_crypto_roundtrip 4 0.120265
+fips202_cpu 4 0.000255067
+fips202_cuda 4 0.0497026
+dilithium_launch 4 0.000340357
+benchmark_policy 4 0.000377751
+platform 4 0.000255695
+mlkem_cli_pqcuda_test 3 0.97214
+mlkem_cli_pqcuda_test_static 3 0.692006
+mlkem_keygen_json_v1_1_0_41 3 0.374359
+mlkem_encapdecap_json_v1_1_0_41 2 1.12725
+---

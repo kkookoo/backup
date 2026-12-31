@@ -1,0 +1,18 @@
+2026-09-16 19:06:09,613 BoardTestCase INFO: Runnning ml-kem-768 - m4fstack - test
+2026-09-16 19:06:09,613 Implementation INFO: Building ml-kem-768 - m4fstack - test
+2026-09-16 19:06:09,618 Implementation DEBUG: make stdout output:
+make: 'bin/crypto_kem_ml-kem-768_m4fstack_test.bin' is up to date.
+2026-09-16 19:06:09,619 Platform INFO: Running QEMU: qemu-system-arm -M mps2-an386 -nographic -semihosting -kernel bin/crypto_kem_ml-kem-768_m4fstack_test.bin
+2026-09-16 19:06:09,675 BoardTestCase INFO: Test ml-kem-768 - m4fstack - test Successful
+2026-09-16 19:06:09,676 BoardTestCase INFO: Runnning ml-kem-768 - m4fspeed - test
+2026-09-16 19:06:09,676 Implementation INFO: Building ml-kem-768 - m4fspeed - test
+2026-09-16 19:06:09,681 Implementation DEBUG: make stdout output:
+make: 'bin/crypto_kem_ml-kem-768_m4fspeed_test.bin' is up to date.
+2026-09-16 19:06:09,682 Platform INFO: Running QEMU: qemu-system-arm -M mps2-an386 -nographic -semihosting -kernel bin/crypto_kem_ml-kem-768_m4fspeed_test.bin
+2026-09-16 19:06:09,740 BoardTestCase INFO: Test ml-kem-768 - m4fspeed - test Successful
+2026-09-16 19:06:09,740 BoardTestCase INFO: Runnning ml-kem-768 - clean - test
+2026-09-16 19:06:09,740 Implementation INFO: Building ml-kem-768 - clean - test
+2026-09-16 19:06:09,746 Implementation DEBUG: make stdout output:
+make: 'bin/mupq_pqclean_crypto_kem_ml-kem-768_clean_test.bin' is up to date.
+2026-09-16 19:06:09,747 Platform INFO: Running QEMU: qemu-system-arm -M mps2-an386 -nographic -semihosting -kernel bin/mupq_pqclean_crypto_kem_ml-kem-768_clean_test.bin
+2026-09-16 19:06:09,829 BoardTestCase INFO: Test ml-kem-768 - clean - test Successful

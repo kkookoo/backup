@@ -1,0 +1,115 @@
+Start testing: Oct 02 12:46 KST
+----------------------------------------------------------
+1/7 Testing: kyber_kat
+1/7 Test: kyber_kat
+Command: "/home/junekoo/PQCUDA/PQHybrid/build-cuda126/pqcuda_kyber_kat_test" "/home/junekoo/PQCUDA/PQHybrid/tests/kat/kyber1024_round2.bin"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-cuda126
+"kyber_kat" start time: Oct 02 12:46 KST
+Output:
+----------------------------------------------------------
+PASS: Kyber1024 round2 reference KAT, batches 1/4/33, pk/sk/ct/ss/decaps/rejection
+<end of output>
+Test time =   1.14 sec
+----------------------------------------------------------
+Test Passed.
+"kyber_kat" end time: Oct 02 12:46 KST
+"kyber_kat" time elapsed: 00:00:01
+----------------------------------------------------------
+
+2/7 Testing: common_crypto_roundtrip
+2/7 Test: common_crypto_roundtrip
+Command: "/home/junekoo/PQCUDA/PQHybrid/build-cuda126/pqcuda_common_crypto_roundtrip_test"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-cuda126
+"common_crypto_roundtrip" start time: Oct 02 12:46 KST
+Output:
+----------------------------------------------------------
+PASS: Kyber KEM and Dilithium 2/3/5 sign/verify, including modified inputs
+<end of output>
+Test time =   2.69 sec
+----------------------------------------------------------
+Test Passed.
+"common_crypto_roundtrip" end time: Oct 02 12:46 KST
+"common_crypto_roundtrip" time elapsed: 00:00:02
+----------------------------------------------------------
+
+3/7 Testing: fips202_cpu
+3/7 Test: fips202_cpu
+Command: "/home/junekoo/PQCUDA/PQHybrid/build-cuda126/pqcuda_fips202_cpu_test"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-cuda126
+"fips202_cpu" start time: Oct 02 12:46 KST
+Output:
+----------------------------------------------------------
+PASS: CPU SHA3/SHAKE vectors and incremental absorb/squeeze
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"fips202_cpu" end time: Oct 02 12:46 KST
+"fips202_cpu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/7 Testing: fips202_cuda
+4/7 Test: fips202_cuda
+Command: "/home/junekoo/PQCUDA/PQHybrid/build-cuda126/pqcuda_fips202_cuda_test"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-cuda126
+"fips202_cuda" start time: Oct 02 12:46 KST
+Output:
+----------------------------------------------------------
+PASS: CUDA thread/warp SHA3/SHAKE vectors, partial batch and multi-block output
+<end of output>
+Test time =   0.25 sec
+----------------------------------------------------------
+Test Passed.
+"fips202_cuda" end time: Oct 02 12:46 KST
+"fips202_cuda" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/7 Testing: dilithium_launch
+5/7 Test: dilithium_launch
+Command: "/home/junekoo/PQCUDA/PQHybrid/build-cuda126/pqcuda_dilithium_launch_test"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-cuda126
+"dilithium_launch" start time: Oct 02 12:46 KST
+Output:
+----------------------------------------------------------
+PASS: all modes/variants, launch geometry, snapshots and invalid arguments
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"dilithium_launch" end time: Oct 02 12:46 KST
+"dilithium_launch" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: benchmark_policy
+6/7 Test: benchmark_policy
+Command: "/home/junekoo/PQCUDA/PQHybrid/build-cuda126/pqcuda_benchmark_policy_test"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-cuda126
+"benchmark_policy" start time: Oct 02 12:46 KST
+Output:
+----------------------------------------------------------
+PASS: near-peak throughput and total-latency selection
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"benchmark_policy" end time: Oct 02 12:46 KST
+"benchmark_policy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/7 Testing: platform
+7/7 Test: platform
+Command: "/home/junekoo/PQCUDA/PQHybrid/build-cuda126/pqcuda_platform_test"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-cuda126
+"platform" start time: Oct 02 12:46 KST
+Output:
+----------------------------------------------------------
+PASS: line input, OS randomness, and monotonic timing
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"platform" end time: Oct 02 12:46 KST
+"platform" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 02 12:46 KST

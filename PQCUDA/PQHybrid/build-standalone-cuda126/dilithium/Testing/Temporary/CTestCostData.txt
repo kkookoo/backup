@@ -1,0 +1,4 @@
+test_cuDilithium2 2 0.254294
+test_cuDilithium3 2 0.332577
+test_cuDilithium5 2 0.389512
+---

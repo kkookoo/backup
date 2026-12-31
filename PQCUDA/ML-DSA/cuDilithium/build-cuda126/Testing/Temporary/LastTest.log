@@ -1,0 +1,51 @@
+Start testing: Aug 26 13:52 KST
+----------------------------------------------------------
+1/3 Testing: test_cuDilithium2
+1/3 Test: test_cuDilithium2
+Command: "/usr/bin/sh" "-c" ""/home/junekoo/PQCUDA/ML-DSA/cuDilithium/build-cuda126/bin/test_cuDilithium2" && echo "a0835b0f41084881409e42866012996d2bf72fb8694535f190b2a2bfaf271660 tvecs2" | sha256sum --check"
+Directory: /home/junekoo/PQCUDA/ML-DSA/cuDilithium/build-cuda126/tests
+"test_cuDilithium2" start time: Aug 26 13:52 KST
+Output:
+----------------------------------------------------------
+tvecs2: OK
+<end of output>
+Test time =   0.49 sec
+----------------------------------------------------------
+Test Passed.
+"test_cuDilithium2" end time: Aug 26 13:52 KST
+"test_cuDilithium2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: test_cuDilithium3
+2/3 Test: test_cuDilithium3
+Command: "/usr/bin/sh" "-c" ""/home/junekoo/PQCUDA/ML-DSA/cuDilithium/build-cuda126/bin/test_cuDilithium3" && echo "98c70f95be840482fd656b264a559fa770c0e693629d019504b42c8229bab123 tvecs3" | sha256sum --check"
+Directory: /home/junekoo/PQCUDA/ML-DSA/cuDilithium/build-cuda126/tests
+"test_cuDilithium3" start time: Aug 26 13:52 KST
+Output:
+----------------------------------------------------------
+tvecs3: OK
+<end of output>
+Test time =   0.63 sec
+----------------------------------------------------------
+Test Passed.
+"test_cuDilithium3" end time: Aug 26 13:52 KST
+"test_cuDilithium3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: test_cuDilithium5
+3/3 Test: test_cuDilithium5
+Command: "/usr/bin/sh" "-c" ""/home/junekoo/PQCUDA/ML-DSA/cuDilithium/build-cuda126/bin/test_cuDilithium5" && echo "d702f8ae15b5d9f0234120a3a073e617f7aebc9d52df0beae7bb47e14a17c1d3 tvecs5" | sha256sum --check"
+Directory: /home/junekoo/PQCUDA/ML-DSA/cuDilithium/build-cuda126/tests
+"test_cuDilithium5" start time: Aug 26 13:52 KST
+Output:
+----------------------------------------------------------
+tvecs5: OK
+<end of output>
+Test time =   0.77 sec
+----------------------------------------------------------
+Test Passed.
+"test_cuDilithium5" end time: Aug 26 13:52 KST
+"test_cuDilithium5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 26 13:52 KST

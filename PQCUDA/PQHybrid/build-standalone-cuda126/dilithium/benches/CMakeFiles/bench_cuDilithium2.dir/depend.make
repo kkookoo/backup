@@ -1,0 +1,2 @@
+# Empty dependencies file for bench_cuDilithium2.
+# This may be replaced when dependencies are built.

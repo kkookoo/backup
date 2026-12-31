@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcuDilithium5.a CMakeFiles/cuDilithium5.dir/ntt.cu.o CMakeFiles/cuDilithium5.dir/api.cu.o CMakeFiles/cuDilithium5.dir/keypair.cu.o CMakeFiles/cuDilithium5.dir/sign.cu.o CMakeFiles/cuDilithium5.dir/verify.cu.o
+/usr/bin/ranlib libcuDilithium5.a

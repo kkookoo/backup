@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcuDilithium3.a CMakeFiles/cuDilithium3.dir/ntt.cu.o CMakeFiles/cuDilithium3.dir/api.cu.o CMakeFiles/cuDilithium3.dir/keypair.cu.o CMakeFiles/cuDilithium3.dir/sign.cu.o CMakeFiles/cuDilithium3.dir/verify.cu.o
+/usr/bin/ranlib libcuDilithium3.a

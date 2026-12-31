@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpqcuda_random.a CMakeFiles/pqcuda_random.dir/randombytes/randombytes.c.o
+/usr/bin/ranlib libpqcuda_random.a

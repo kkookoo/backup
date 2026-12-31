@@ -1,0 +1,21 @@
+Start testing: Nov 13 18:38 KST
+----------------------------------------------------------
+4/12 Testing: mlkem_encapdecap_json_v1_1_0_41
+4/12 Test: mlkem_encapdecap_json_v1_1_0_41
+Command: "/usr/bin/python3" "-B" "/home/junekoo/PQCUDA/PQHybrid/tests/mlkem_encapdecap_json_test.py" "--driver" "/home/junekoo/PQCUDA/PQHybrid/build-mlkem-cuda126/pqcuda_mlkem_encapdecap_driver" "--vectors" "/home/junekoo/PQCUDA/PQHybrid/tests/acvp/v1.1.0.41/ML-KEM-encapDecap-FIPS203"
+Directory: /home/junekoo/PQCUDA/PQHybrid/build-mlkem-cuda126
+"mlkem_encapdecap_json_v1_1_0_41" start time: Nov 13 18:38 KST
+Output:
+----------------------------------------------------------
+Loaded ML-KEM-1024 cases: {'encapsulation': 25, 'decapsulation': 10, 'encapsulationKeyCheck': 10, 'decapsulationKeyCheck': 10}
+Skipped unsupported parameter sets: ML-KEM-512, ML-KEM-768
+PASS: 55 unique cases; 145 checked results; ciphertexts, shared secrets and key-validation outcomes all match
+<end of output>
+Test time =   2.25 sec
+----------------------------------------------------------
+Test Passed.
+"mlkem_encapdecap_json_v1_1_0_41" end time: Nov 13 18:38 KST
+"mlkem_encapdecap_json_v1_1_0_41" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Nov 13 18:38 KST

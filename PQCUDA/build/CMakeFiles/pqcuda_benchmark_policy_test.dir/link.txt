@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/pqcuda_benchmark_policy_test.dir/tests/benchmark_policy_test.c.o -o pqcuda_benchmark_policy_test 

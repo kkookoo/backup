@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpqcuda.a CMakeFiles/pqcuda_static.dir/src/kyber_wrapper.cu.o CMakeFiles/pqcuda_static.dir/src/dilithium_dispatch.cpp.o CMakeFiles/dilithium_wrapper2.dir/src/dilithium_wrapper.cu.o CMakeFiles/dilithium_wrapper3.dir/src/dilithium_wrapper.cu.o CMakeFiles/dilithium_wrapper5.dir/src/dilithium_wrapper.cu.o
+/usr/bin/ranlib libpqcuda.a

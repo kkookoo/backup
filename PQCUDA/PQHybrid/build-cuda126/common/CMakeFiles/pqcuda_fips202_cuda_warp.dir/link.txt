@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpqcuda_fips202_cuda_warp.a CMakeFiles/pqcuda_fips202_cuda_warp.dir/fips202_cuda/warp/fips202.cu.o
+/usr/bin/ranlib libpqcuda_fips202_cuda_warp.a

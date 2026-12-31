@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/pqcuda_fips202_cpu_test.dir/tests/fips202_cpu_test.c.o -o pqcuda_fips202_cpu_test  common/libpqcuda_fips202_cpu.a 

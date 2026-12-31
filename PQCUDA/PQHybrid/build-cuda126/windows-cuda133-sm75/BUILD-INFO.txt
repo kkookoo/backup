@@ -1,0 +1,7 @@
+Windows x64 build validation package
+MSVC 19.51.36256.0 / CUDA 13.3.33 / Release / sm_75 + compute_75 PTX
+DLL exports, static/shared C consumers, CLI menus and CPU platform tests passed.
+Requires a compatible GPU (compute capability 7.5 or later), NVIDIA driver and CUDA 13.3 runtime.
+This binary does not run GPU operations on GTX 1070 (sm_61).
+For GTX 1070, rebuild with Windows CUDA 12.6 and a supported MSVC 193x toolset as described in README.md.
+Windows GPU operations were not tested.

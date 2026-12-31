@@ -1,0 +1,32 @@
+PQCUDA 메뉴를 선택하세요.
+  1. Run algorithm
+  2. Benchmark
+  3. KAT test
+선택: 
+Benchmark 알고리즘을 선택하세요.
+  1. ML-KEM (Kyber1024)
+  2. ML-DSA (cuDilithium)
+선택: 
+ML-DSA mode를 선택하세요.
+  2. Dilithium-2
+  3. Dilithium-3
+  5. Dilithium-5
+선택: 
+Benchmark 작업을 선택하세요.
+  1. keypair
+  2. sign
+  3. verify
+선택: Batch 크기를 입력하세요 (1-16384).
+Batch: 
+Tuning ML-DSA-2 kernel variants for batch=16384...
+
+ML-DSA sign benchmark results:
++------------+------------------+--------------------+
+| Batch      | Latency          | Throughput         |
++------------+------------------+--------------------+
+| 16384      |    0.008223 ms  |   121603.319 ops/s |
++------------+------------------+--------------------+
+
+1. Exit
+2. View per-kernel tuning details
+Selection: 
